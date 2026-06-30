@@ -1,0 +1,321 @@
+{
+  "dataset_rows": 1470,
+  "dataset_columns": 35,
+  "attrition_rate_pct": 16.12,
+  "employees_left": 237,
+  "employees_stayed": 1233,
+  "comparison": [
+    {
+      "Model": "Logistic Regression",
+      "Precision": 0.4074074074074074,
+      "Recall": 0.7021276595744681,
+      "F1-Score": 0.515625,
+      "ROC-AUC": 0.8189335860108536
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Precision": 0.39285714285714285,
+      "Recall": 0.46808510638297873,
+      "F1-Score": 0.42718446601941745,
+      "ROC-AUC": 0.7652683262985616
+    },
+    {
+      "Model": "Random Forest",
+      "Precision": 0.4375,
+      "Recall": 0.2978723404255319,
+      "F1-Score": 0.35443037974683544,
+      "ROC-AUC": 0.7718149711430786
+    }
+  ],
+  "best_model": "Logistic Regression",
+  "best_model_confusion_matrix": [
+    [
+      199,
+      48
+    ],
+    [
+      14,
+      33
+    ]
+  ],
+  "top10_features": [
+    {
+      "feature": "JobRole_Research Director",
+      "absolute_coefficient": 1.5474624404130934
+    },
+    {
+      "feature": "BusinessTravel_Non-Travel",
+      "absolute_coefficient": 1.1764955051344925
+    },
+    {
+      "feature": "JobRole_Laboratory Technician",
+      "absolute_coefficient": 0.9652438416558735
+    },
+    {
+      "feature": "JobRole_Sales Representative",
+      "absolute_coefficient": 0.8576959456738542
+    },
+    {
+      "feature": "BusinessTravel_Travel_Frequently",
+      "absolute_coefficient": 0.7789235604553475
+    },
+    {
+      "feature": "EducationField_Other",
+      "absolute_coefficient": 0.6799226851216388
+    },
+    {
+      "feature": "TenureBand_0-1 years",
+      "absolute_coefficient": 0.654215941259185
+    },
+    {
+      "feature": "TenureBand_2-3 years",
+      "absolute_coefficient": 0.6323280059358601
+    },
+    {
+      "feature": "IncomeBand_Upper-middle income",
+      "absolute_coefficient": 0.5853049538234274
+    },
+    {
+      "feature": "EducationField_Human Resources",
+      "absolute_coefficient": 0.5718364602326216
+    }
+  ],
+  "eda": {
+    "department_attrition": [
+      {
+        "Department": "Sales",
+        "employees": 446,
+        "left": 92,
+        "attrition_rate": 0.2062780269058296,
+        "median_monthly_income": 5754.5,
+        "attrition_rate_pct": 20.63
+      },
+      {
+        "Department": "Human Resources",
+        "employees": 63,
+        "left": 12,
+        "attrition_rate": 0.19047619047619047,
+        "median_monthly_income": 3886.0,
+        "attrition_rate_pct": 19.05
+      },
+      {
+        "Department": "Research & Development",
+        "employees": 961,
+        "left": 133,
+        "attrition_rate": 0.1383975026014568,
+        "median_monthly_income": 4374.0,
+        "attrition_rate_pct": 13.84
+      }
+    ],
+    "jobrole_attrition": [
+      {
+        "JobRole": "Sales Representative",
+        "employees": 83,
+        "left": 33,
+        "attrition_rate": 0.39759036144578314,
+        "median_monthly_income": 2579.0,
+        "attrition_rate_pct": 39.76
+      },
+      {
+        "JobRole": "Laboratory Technician",
+        "employees": 259,
+        "left": 62,
+        "attrition_rate": 0.23938223938223938,
+        "median_monthly_income": 2886.0,
+        "attrition_rate_pct": 23.94
+      },
+      {
+        "JobRole": "Human Resources",
+        "employees": 52,
+        "left": 12,
+        "attrition_rate": 0.23076923076923078,
+        "median_monthly_income": 3093.0,
+        "attrition_rate_pct": 23.08
+      },
+      {
+        "JobRole": "Sales Executive",
+        "employees": 326,
+        "left": 57,
+        "attrition_rate": 0.17484662576687116,
+        "median_monthly_income": 6231.0,
+        "attrition_rate_pct": 17.48
+      },
+      {
+        "JobRole": "Research Scientist",
+        "employees": 292,
+        "left": 47,
+        "attrition_rate": 0.16095890410958905,
+        "median_monthly_income": 2887.5,
+        "attrition_rate_pct": 16.1
+      },
+      {
+        "JobRole": "Manufacturing Director",
+        "employees": 145,
+        "left": 10,
+        "attrition_rate": 0.06896551724137931,
+        "median_monthly_income": 6447.0,
+        "attrition_rate_pct": 6.9
+      },
+      {
+        "JobRole": "Healthcare Representative",
+        "employees": 131,
+        "left": 9,
+        "attrition_rate": 0.06870229007633588,
+        "median_monthly_income": 6811.0,
+        "attrition_rate_pct": 6.87
+      },
+      {
+        "JobRole": "Manager",
+        "employees": 102,
+        "left": 5,
+        "attrition_rate": 0.049019607843137254,
+        "median_monthly_income": 17454.5,
+        "attrition_rate_pct": 4.9
+      },
+      {
+        "JobRole": "Research Director",
+        "employees": 80,
+        "left": 2,
+        "attrition_rate": 0.025,
+        "median_monthly_income": 16510.0,
+        "attrition_rate_pct": 2.5
+      }
+    ],
+    "income_attrition": [
+      {
+        "IncomeBand": "Low income",
+        "employees": "369",
+        "left": "108",
+        "attrition_rate": "0.2926829268292683",
+        "median_monthly_income": "2379.0",
+        "attrition_rate_pct": "29.27"
+      },
+      {
+        "IncomeBand": "Lower-middle income",
+        "employees": "366",
+        "left": "52",
+        "attrition_rate": "0.14207650273224043",
+        "median_monthly_income": "4032.0",
+        "attrition_rate_pct": "14.21"
+      },
+      {
+        "IncomeBand": "Upper-middle income",
+        "employees": "367",
+        "left": "39",
+        "attrition_rate": "0.10626702997275204",
+        "median_monthly_income": "6077.0",
+        "attrition_rate_pct": "10.63"
+      },
+      {
+        "IncomeBand": "High income",
+        "employees": "368",
+        "left": "38",
+        "attrition_rate": "0.10326086956521739",
+        "median_monthly_income": "13118.0",
+        "attrition_rate_pct": "10.33"
+      }
+    ],
+    "worklife_attrition": [
+      {
+        "WorkLifeBalance": 1,
+        "employees": 80,
+        "left": 25,
+        "attrition_rate": 0.3125,
+        "median_monthly_income": 4269.5,
+        "attrition_rate_pct": 31.25
+      },
+      {
+        "WorkLifeBalance": 4,
+        "employees": 153,
+        "left": 27,
+        "attrition_rate": 0.17647058823529413,
+        "median_monthly_income": 5067.0,
+        "attrition_rate_pct": 17.65
+      },
+      {
+        "WorkLifeBalance": 2,
+        "employees": 344,
+        "left": 58,
+        "attrition_rate": 0.1686046511627907,
+        "median_monthly_income": 4970.0,
+        "attrition_rate_pct": 16.86
+      },
+      {
+        "WorkLifeBalance": 3,
+        "employees": 893,
+        "left": 127,
+        "attrition_rate": 0.1422172452407615,
+        "median_monthly_income": 4941.0,
+        "attrition_rate_pct": 14.22
+      }
+    ],
+    "tenure_attrition": [
+      {
+        "TenureBand": "0-1 years",
+        "employees": "215",
+        "left": "75",
+        "attrition_rate": "0.3488372093023256",
+        "median_monthly_income": "2853.0",
+        "attrition_rate_pct": "34.88"
+      },
+      {
+        "TenureBand": "2-3 years",
+        "employees": "255",
+        "left": "47",
+        "attrition_rate": "0.1843137254901961",
+        "median_monthly_income": "3690.0",
+        "attrition_rate_pct": "18.43"
+      },
+      {
+        "TenureBand": "4-7 years",
+        "employees": "472",
+        "left": "60",
+        "attrition_rate": "0.1271186440677966",
+        "median_monthly_income": "4643.0",
+        "attrition_rate_pct": "12.71"
+      },
+      {
+        "TenureBand": "8-15 years",
+        "employees": "390",
+        "left": "42",
+        "attrition_rate": "0.1076923076923077",
+        "median_monthly_income": "5820.5",
+        "attrition_rate_pct": "10.77"
+      },
+      {
+        "TenureBand": "16+ years",
+        "employees": "138",
+        "left": "13",
+        "attrition_rate": "0.09420289855072464",
+        "median_monthly_income": "13751.0",
+        "attrition_rate_pct": "9.42"
+      }
+    ],
+    "overtime_attrition": [
+      {
+        "OverTime": "Yes",
+        "employees": 416,
+        "left": 127,
+        "attrition_rate": 0.30528846153846156,
+        "median_monthly_income": 5061.5,
+        "attrition_rate_pct": 30.53
+      },
+      {
+        "OverTime": "No",
+        "employees": 1054,
+        "left": 110,
+        "attrition_rate": 0.10436432637571158,
+        "median_monthly_income": 4880.0,
+        "attrition_rate_pct": 10.44
+      }
+    ]
+  },
+  "insights": [
+    "Sales has the highest department attrition rate at 20.63%, compared with 13.84% in Research & Development.",
+    "Sales Representative is the riskiest role: 39.76% left, far above the company average of 16.12%.",
+    "Employees working overtime left at 30.53%, versus 10.44% for employees not working overtime.",
+    "Early-tenure employees are a major risk group: the 0-1 years band has an attrition rate of 34.88%.",
+    "Lower income is associated with higher attrition: the low-income quartile has 29.27% attrition, while the high-income quartile has 10.33%."
+  ],
+  "hr_summary": "The strongest warning signs in this analysis are: JobRole_Research Director, BusinessTravel_Non-Travel, JobRole_Laboratory Technician. Attrition is not explained by salary alone. Lower income employees leave more often, but overtime, early tenure, job role, and satisfaction-related variables also show strong separation between employees who stay and employees who leave. Sales deserves priority attention because it has the highest department attrition rate, and Sales Representative is the most exposed job role. HR should run targeted stay interviews for Sales Representatives and early-tenure employees who are working overtime, especially where satisfaction scores are low. HR should also review workload planning and manager check-ins during the first two years, because early attrition is expensive and preventable. A key limitation is that the model learns from historical HR records only; it cannot see private reasons for leaving, external job offers, manager-specific context, or recent events that were not captured in the dataset."
+}

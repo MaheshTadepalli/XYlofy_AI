@@ -1,0 +1,15 @@
+Employee Attrition Prediction - HR Director Summary
+
+Dataset reviewed: 1,470 employees. Overall attrition was 16.12% (237 employees left and 1233 stayed), so employees who left are a minority group and need focused attention.
+
+The best performing model was Logistic Regression. On the test group, it achieved precision 0.41, recall 0.70, F1-score 0.52, and ROC-AUC 0.82. For HR use, the model should be treated as an early-warning tool rather than an automatic decision maker.
+
+The most important warning signals were JobRole_Research Director, BusinessTravel_Non-Travel, and JobRole_Laboratory Technician. The EDA also shows practical retention hotspots: Sales had the highest department attrition rate at 20.63%, and Sales Representative had the highest job-role attrition rate at 39.76%.
+
+Salary matters, but it does not explain attrition by itself. Lower income employees had higher attrition, yet overtime, early tenure, job role, work-life balance, and satisfaction patterns also contributed meaningfully. This means retention should combine pay review with workload, manager support, and career-growth interventions.
+
+Recommendations:
+1. Start monthly stay interviews for high-risk Sales and early-tenure employees, especially those working overtime or reporting low satisfaction.
+2. Create a focused retention plan for Sales Representative roles: workload review, manager check-ins, career-path conversations, and compensation benchmarking for low-income employees.
+
+Limitation: this model is based only on historical HR records. It cannot see personal reasons, external job offers, manager-specific events, or workplace changes that were not recorded in the dataset.
