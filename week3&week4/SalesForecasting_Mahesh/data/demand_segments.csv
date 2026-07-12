@@ -1,0 +1,18 @@
+Sub-Category,Total Sales,Growth Rate,Sales Volatility,Average Order Value,Cluster,PCA1,PCA2,Demand Segment,Stocking Strategy
+Accessories,164186.7,1.4505596052510443,2579.9948090711305,217.17817460317463,0,0.21913461074369836,0.11463609739407538,"High Volume, Stable Demand",Use higher safety stock and automated replenishment.
+Appliances,104618.403,1.6524291235604653,1821.6215390281989,227.92680392156865,2,-0.2716076023462249,0.6991677353869794,"Low Volume, High Volatility",Keep lean inventory; use supplier flexibility and alerts.
+Art,26705.41,0.49649531482141496,330.4883427284576,34.019630573248406,2,-1.7041827006382575,0.5035696121858243,"Low Volume, High Volatility",Keep lean inventory; use supplier flexibility and alerts.
+Binders,200028.785,0.6577863849255771,3848.2236478754903,134.0675502680965,0,0.5411162427811375,-0.8264084288946449,"High Volume, Stable Demand",Use higher safety stock and automated replenishment.
+Bookcases,113813.1987,0.498465978211877,2229.359866723265,503.5982243362832,2,-0.1604727338324893,-0.007069271464892764,"Low Volume, High Volatility",Keep lean inventory; use supplier flexibility and alerts.
+Chairs,322822.73099999997,0.2095467746465638,4407.23295981141,531.8331647446457,0,1.5703469545430129,-1.683463551334768,"High Volume, Stable Demand",Use higher safety stock and automated replenishment.
+Copiers,146248.094,4.797295097726388,4969.718971524921,2215.8802121212125,1,3.8437093450319546,3.1278197872680353,Growing Demand,Increase purchase orders gradually and monitor weekly acceleration.
+Envelopes,16128.046,-0.12121344538689433,234.26571627197984,65.03244354838709,2,-1.9415429067372858,0.1954406789891812,"Low Volume, High Volatility",Keep lean inventory; use supplier flexibility and alerts.
+Fasteners,3001.96,0.30468363778403007,49.094264380225326,14.02785046728972,2,-1.99434841090791,0.5443054628088798,"Low Volume, High Volatility",Keep lean inventory; use supplier flexibility and alerts.
+Furnishings,89212.018,1.0682496850843728,1360.0178672616057,95.82386466165413,2,-0.8069021075778006,0.40330924999137,"Low Volume, High Volatility",Keep lean inventory; use supplier flexibility and alerts.
+Labels,12347.726,0.360733728832635,223.47121839221342,34.587467787114846,2,-1.8508342229904626,0.5135580589920864,"Low Volume, High Volatility",Keep lean inventory; use supplier flexibility and alerts.
+Machines,189238.631,-0.2979312008716455,5389.830647157584,1645.5533130434783,3,2.1784325786775036,-0.7792816946686183,Declining Demand,Reduce reorder quantities and clear slow-moving stock.
+Paper,76828.304,0.9190197088871187,1024.8249818349855,57.42025710014948,2,-1.0672059011238342,0.4041895106171334,"Low Volume, High Volatility",Keep lean inventory; use supplier flexibility and alerts.
+Phones,327782.448,0.3555760708226131,4052.7182205208205,374.1808767123287,0,1.3611522000222314,-1.6532266893142247,"High Volume, Stable Demand",Use higher safety stock and automated replenishment.
+Storage,219343.392,0.3836610808437805,2822.0843101166624,263.6338846153846,0,0.30155409373155,-0.9000212984031175,"High Volume, Stable Demand",Use higher safety stock and automated replenishment.
+Supplies,46420.308,0.1127603828784524,1959.2900119674755,252.28428260869563,2,-0.9276992739789975,0.03207174169962122,"Low Volume, High Volatility",Keep lean inventory; use supplier flexibility and alerts.
+Tables,202810.628,0.3307801608152845,3224.0825044607163,645.8937197452229,0,0.7093498346021739,-0.6885970012529198,"High Volume, Stable Demand",Use higher safety stock and automated replenishment.

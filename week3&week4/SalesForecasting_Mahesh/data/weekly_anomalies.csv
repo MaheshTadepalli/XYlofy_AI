@@ -1,0 +1,210 @@
+date,sales,week,month,rolling_mean_4,rolling_std_4,isolation_anomaly,z_score,z_anomaly,explanation
+2014-12-29,304.508,1,12,304.508,0.0,True,,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-01-05,4619.108,2,1,2461.808,3050.8829181074784,False,0.7071067811865475,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2015-01-12,4130.533,3,1,3018.0496666666672,2362.6590243216083,False,0.4708607217043353,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2015-01-19,3092.544,4,1,3036.67325,1929.4625663372994,False,0.028956638483046363,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2015-01-26,2527.914,5,1,3592.52475,953.3629678904662,False,-1.1166898504099596,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2015-02-02,968.534,6,2,2679.88125,1319.909656020789,False,-1.2965639293520295,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2015-02-09,2771.054,7,2,2340.0115,943.1084566253945,False,0.45704446500495266,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2015-02-16,224.912,8,2,1623.1035000000002,1227.446277488754,False,-1.1391060656932177,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2015-02-23,2289.643,9,2,1563.53575,1173.4951624886444,False,0.6187560658197655,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2015-03-02,4030.728,10,3,2329.08425,1583.2482624550446,False,1.074780115255814,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-03-09,4139.602,11,3,2671.22125,1837.9727544022294,False,0.7989132300699238,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-03-16,37703.665,12,3,12040.9095,17129.486138228636,True,1.4981626006122442,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2015-03-23,3998.7769999999996,13,3,12468.193,16823.756002701914,False,-0.5034200447652595,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-03-30,10363.902,14,3,14051.486499999999,16045.001816487204,False,-0.22982761499040683,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2015-04-06,8418.293,15,4,15121.15925,15288.741667993965,False,-0.43841843858425816,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-04-13,2198.37,16,4,6244.8355,3790.7469872414617,False,-1.067458607398281,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-04-20,5660.104,17,4,6660.16725,3545.721292641711,False,-0.282047901530047,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-04-27,4974.812,18,4,5312.8947499999995,2554.6439359591377,False,-0.1323404585825644,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-05-04,6332.464,19,5,4791.4375,1815.3943032420093,False,0.8488659996607726,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-05-11,3967.87,20,5,5233.8125,1009.6948769687193,False,-1.2537871874724977,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-05-18,6241.9839999999995,21,5,5379.282499999999,1126.7194978595505,False,0.7656754867905364,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-05-25,6523.233,22,5,5766.38775,1204.7288689909153,False,0.6282286989884589,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-06-01,8569.948,23,6,6325.758750000001,1883.4400296038452,False,1.1915374074703258,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-06-08,8683.282000000001,24,6,7504.61175,1301.4783862746779,False,0.9056395115202797,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-06-15,11139.4446,25,6,8728.976900000001,1888.830228832245,False,1.2761695906837813,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2015-06-22,5143.956999999999,26,6,8384.1579,2464.041386287726,False,-1.3149945118745026,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-06-29,3158.4,27,6,7031.2708999999995,3566.8527018037717,False,-1.0857950198059687,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-07-06,6290.629,28,7,6433.10765,3393.892909526597,False,-0.04198089150074977,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-07-13,1387.6860000000001,29,7,3995.1679999999997,2167.025644763623,False,-1.20325387302208,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-07-20,21590.079999999998,30,7,8106.69875,9214.670768646238,False,1.4632515462059088,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2015-07-27,3255.66,31,7,8131.013749999999,9197.373242425983,False,-0.5300811026686171,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-08-03,13454.076,32,8,9921.8755,9414.426095809393,False,0.3751902095840206,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2015-08-10,3187.942,33,8,10371.939499999999,8899.391284136585,False,-0.8072459419562409,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-08-17,4366.498,34,8,6066.044,4954.903389202777,False,-0.3430028532349346,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-08-24,4901.8925,35,8,6477.602124999999,4705.76500743084,False,-0.3348466450219693,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-08-31,4234.85,36,8,4172.795625,717.1448648046706,False,0.08652976273755013,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-09-07,29959.137,37,9,10865.594375,12732.296659606787,True,1.4996149662122047,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2015-09-14,20685.832000000002,38,9,14945.427875000001,12569.179003336445,False,0.4567047794829106,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2015-09-21,17249.3338,39,9,18032.2882,10650.091321547103,False,-0.07351621468408795,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2015-09-28,11781.179,40,9,19918.87045,7632.0296661574885,False,-1.0662552172831237,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2015-10-05,4751.272,41,10,13616.9042,6955.420101286982,False,-1.274636480743926,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-10-12,10468.226,42,10,11062.5027,5130.892463918736,False,-0.11582326158247287,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2015-10-19,3882.99,43,10,7720.91675,3982.5414554644435,False,-0.963687834243127,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-10-26,14794.436000000002,44,10,8474.231,5127.082501703148,False,1.2327098301812998,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2015-11-02,14934.875,45,11,11020.13175,5190.182386052368,False,0.7542592839357881,False,Holiday and year-end promotion demand likely raised sales.
+2015-11-09,15130.8292,46,11,12185.782550000002,5536.913882295074,False,0.5318931651469473,False,Holiday and year-end promotion demand likely raised sales.
+2015-11-16,26793.6235,47,11,17913.440925000003,5921.728837346598,False,1.4995929092523295,False,Holiday and year-end promotion demand likely raised sales.
+2015-11-23,16191.363000000001,48,11,18262.672675,5714.021545460275,False,-0.3624959511476873,False,Holiday and year-end promotion demand likely raised sales.
+2015-11-30,13185.832,49,11,17825.411925,6106.974501491157,False,-0.7597182408191062,False,Holiday and year-end promotion demand likely raised sales.
+2015-12-07,8971.0645,50,12,16285.47075,7605.665205544343,False,-0.9617049991456339,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2015-12-14,23416.453,51,12,15441.178125,6085.960432077764,False,1.3104381738934867,False,Holiday and year-end promotion demand likely raised sales.
+2015-12-21,10632.52,52,12,14051.467375,6479.505507990455,False,-0.5276556013084318,False,Holiday and year-end promotion demand likely raised sales.
+2015-12-28,15880.6606,53,12,14725.174525,6499.565955772892,False,0.1777789598355718,False,Holiday and year-end promotion demand likely raised sales.
+2016-01-04,1973.444,1,1,12975.769400000001,9018.282336033326,True,-1.220002323063147,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2016-01-11,1720.158,2,1,7551.69565,6927.887091265674,False,-0.8417483676014444,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2016-01-18,358.522,3,1,4983.19615,7299.506111271662,False,-0.6335598709697259,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2016-01-25,10314.516,4,1,3591.66,4537.6615446887,False,1.4815684100258766,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2016-02-01,3249.49,5,2,3910.6715,4429.541015355689,False,-0.14926636816498873,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2016-02-08,2071.846,6,2,3998.5934999999995,4374.719401804986,False,-0.4404276761625063,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2016-02-15,4776.534,7,2,5103.0965,3646.453661754982,False,-0.0895561908341461,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2016-02-22,1853.541,8,2,2987.8527499999996,1340.8413001946003,False,-0.8459701754677258,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2016-02-29,6066.2554,9,2,3692.0441,2067.053714203127,False,1.1485968089200262,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2016-03-07,5375.648,10,3,4517.9946,1852.820954405602,False,0.46289059823113965,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-03-14,13310.136,11,3,6651.3951,4807.222117810317,False,1.3851535745207146,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2016-03-21,5012.915,12,3,7441.2386,3936.9173865320204,False,-0.6168083710131085,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-03-28,2873.5840000000003,13,3,6643.070750000001,4579.7582761050735,False,-0.8230754818801963,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-04-04,6433.63,14,4,6907.56625,4512.21420609737,False,-0.10503407603290821,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-04-11,11463.31,15,4,6445.85975,3651.001746945658,False,1.3742667349303463,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2016-04-18,4603.642,16,4,6343.541499999999,3709.8068572065845,False,-0.4690000226346316,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-04-25,11805.6065,17,4,8576.547125000001,3611.845939895703,False,0.894019132802005,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2016-05-02,7774.9439999999995,18,5,8911.875625,3402.792296255421,False,-0.33411725606970766,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-05-09,4905.0615,19,5,7272.3135,3343.1059635113525,False,-0.7080996013400703,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-05-16,4418.17,20,5,7225.9455,3393.366078482127,False,-0.8274307678751639,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-05-23,6551.177,21,5,5912.338125,1541.0559517025072,False,0.4145461910673857,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-05-30,9418.944,22,5,6323.338125,2256.5357265679895,False,1.371839957397071,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-06-06,4550.428,23,6,6234.679749999999,2336.387592867012,False,-0.7208785713218209,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-06-13,7687.451,24,6,7052.0,2042.4583244259031,False,0.31112066885311523,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-06-20,6242.707,25,6,6974.8825,2073.2624104974425,False,-0.3531513889861761,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-06-27,4014.966,26,6,5623.888000000001,1671.543755874986,False,-0.9625365739575241,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-07-04,4291.2660000000005,27,7,5559.097500000001,1730.9871337030938,False,-0.7324326537816219,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-07-11,10366.159,28,7,6228.7745,2931.042583430054,False,1.4115743399259055,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2016-07-18,3955.1349999999998,29,7,5656.8814999999995,3142.930051467312,False,-0.5414522347404838,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-07-25,7539.815,30,7,6538.09375,3020.8961067499345,False,0.3315973852135262,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-08-01,3837.8992,31,8,6424.752049999999,3139.4728946738187,False,-0.8239768065488474,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-08-08,7272.986,32,8,5651.458799999999,2029.9222034039335,False,0.7988124851685922,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-08-15,7085.682000000001,33,8,6434.09555,1740.7999194610138,False,0.37430289530444416,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-08-22,15773.478,34,8,8492.511299999998,5103.733944367069,False,1.4265960528831871,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2016-08-29,8162.043,35,8,9573.54725,4159.86943383735,False,-0.33931455600949745,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-09-05,8243.94,36,9,9816.28575,4006.375193631804,False,-0.3924609338883854,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-09-12,24095.96,37,9,14068.85525,7577.788529945548,False,1.3232230894772739,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2016-09-19,18316.364999999998,38,9,14704.576999999997,7869.5122423302755,False,0.4589595757373774,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2016-09-26,9591.275,39,9,15061.884999999998,7497.068293031844,False,-0.7296999021717144,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2016-10-03,3987.545,40,10,13997.786249999997,8948.845489497868,False,-1.1186070048642316,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-10-10,9673.8455,41,10,10392.257624999998,5915.220780502413,False,-0.12145144731841778,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2016-10-17,5588.974,42,10,7210.409874999999,2872.452269473253,False,-0.5644779174337111,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-10-24,6122.684,43,10,6343.262124999999,2398.5964003689814,False,-0.09196133412276741,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2016-10-31,15492.867,44,10,9219.592625000001,4558.236197268769,False,1.3762503967562842,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2016-11-07,27965.349199999997,45,11,13792.46855,10486.257970684066,False,1.3515670403705924,False,Holiday and year-end promotion demand likely raised sales.
+2016-11-14,15075.134,46,11,16164.008549999999,8976.560562961544,False,-0.12130197778566065,False,Holiday and year-end promotion demand likely raised sales.
+2016-11-21,13504.0113,47,11,18009.340375,6692.341570673479,False,-0.6732066837028776,False,Holiday and year-end promotion demand likely raised sales.
+2016-11-28,20712.1,48,11,19314.148624999998,6545.341349949269,False,0.21357959810771912,False,Holiday and year-end promotion demand likely raised sales.
+2016-12-05,15675.144,49,12,16241.597324999999,3117.75974429458,False,-0.1816860090122703,False,Holiday and year-end promotion demand likely raised sales.
+2016-12-12,11314.539999999999,50,12,15301.448825,4022.479246123733,False,-0.991157090205497,False,Holiday and year-end promotion demand likely raised sales.
+2016-12-19,22843.047,51,12,17636.20775,5176.277371557838,False,1.0059042196251091,False,Holiday and year-end promotion demand likely raised sales.
+2016-12-26,10421.8172,52,12,15063.637049999998,5671.430746299982,False,-0.8184565866432032,False,Holiday and year-end promotion demand likely raised sales.
+2017-01-02,5769.608,1,1,12587.253049999998,7256.5029341676645,False,-0.9395221240659493,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2017-01-09,2174.507,2,1,10302.2448,9016.483710120958,False,-0.901430985881631,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2017-01-16,3227.454,3,1,5398.34655,3673.282289880859,False,-0.5909952948566912,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2017-01-23,2662.052,4,1,3458.4052500000003,1599.7468389949001,False,-0.49779954589586084,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2017-01-30,17926.368000000002,5,1,6497.59525,7631.320427597545,True,1.4976140575449473,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-02-06,3821.642,6,2,6909.379,7359.903186814439,False,-0.41953500224456813,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2017-02-13,2920.111,7,2,6832.543250000001,7412.570343637687,False,-0.5278104717560078,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2017-02-20,2628.088,8,2,6824.052250000001,7418.956700972916,False,-0.5655733574303979,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2017-02-27,14419.498,9,2,5947.33475,5670.908287684984,False,1.4939693643782348,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-03-06,14129.183,10,3,8524.220000000001,6641.7950177633475,False,0.8438928008180979,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-03-13,14902.938,11,3,11519.92675,5936.477437156902,False,0.569868459168303,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-03-20,4575.475,12,3,12006.773500000001,4964.468007945839,False,-1.4968972482259721,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2017-03-27,7145.821,13,3,10188.35425,5115.9506521280055,False,-0.5947151286016497,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2017-04-03,9674.379,14,4,9074.65325,4408.00683893181,False,0.1360537249405295,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-04-10,15502.758,15,4,9224.60825,4674.514392533155,False,1.3430592405552149,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-04-17,7107.204,16,4,9857.5405,3950.5190489057304,False,-0.6961962380011371,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2017-04-24,2779.0460000000003,17,4,8765.84675,5316.774806590766,False,-1.1260211251713461,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2017-05-01,10158.411,18,5,8886.85475,5349.751259913145,False,0.23768511622737462,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-05-08,4767.564,19,5,6203.05625,3175.258443239583,False,-0.45208674369681445,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2017-05-15,8770.649,20,5,6618.9175,3431.7189863152175,False,0.6270127328550306,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2017-05-22,23367.662,21,5,11766.0715,8065.009559697023,False,1.438509206235316,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-05-29,12066.989,22,5,12243.216,7994.340689034089,False,-0.022043969209585096,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-06-05,10913.018,23,6,13779.5795,6536.330566778509,False,-0.43855822019919827,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-06-12,10713.721,24,6,14265.3475,6097.460488419344,False,-0.5824763451514706,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-06-19,10503.088,25,6,11049.204,698.862042076521,False,-0.781436059078744,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-06-26,7617.454,26,6,9936.820249999999,1555.2765872758043,False,-1.491288603567653,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2017-07-03,9571.03,27,7,9601.323250000001,1412.7117305191,False,-0.021443334365794067,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-07-10,4431.985,28,7,8030.88925,2683.706435505617,False,-1.3410200916114576,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2017-07-17,9716.872,29,7,7834.33525,2461.9151061761377,False,0.7646635520767275,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-07-24,9929.576000000001,30,7,8412.36575,2657.667978898844,False,0.5708802837849701,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-07-31,5045.558,31,7,7280.99775,2947.4573581155664,False,-0.7584298866427744,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2017-08-07,6791.8325,32,8,7870.959625,2365.917973363949,False,-0.45611349892475667,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2017-08-14,3783.892,33,8,6387.7146250000005,2663.917536580585,False,-0.9774411517040718,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2017-08-21,14460.025,34,8,7520.326875,4788.024668563583,False,1.449386460049698,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-08-28,17558.9918,35,8,10648.685324999999,6436.3381619606025,False,1.0736394361378647,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2017-09-04,14920.9956,36,9,12680.9761,6086.483522278166,False,0.3680318022386698,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2017-09-11,16528.072,37,9,15867.0211,1434.6143981473328,False,0.46078646697933895,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2017-09-18,13848.655,38,9,15714.1786,1650.7650532509565,False,-1.1300963733912979,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2017-09-25,9753.1413,39,9,13762.715975,2890.956025557023,False,-1.3869372759578533,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2017-10-02,28412.098,40,10,17135.491575,8017.339568252363,False,1.4065272312593466,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2017-10-09,7439.001,41,10,14863.223825000001,9413.348134045353,False,-0.7886909863822775,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2017-10-16,12415.174,42,10,14504.853575000001,9491.807878005218,False,-0.22015611797645904,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2017-10-23,6625.845,43,10,13723.0295,10121.56544911944,False,-0.7011943493995234,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2017-10-30,16321.3878,44,10,10700.35195,4537.792253024069,False,1.2387159959237968,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2017-11-06,20640.302,45,11,14000.677199999998,5954.614052679223,False,1.1150386475530794,False,Holiday and year-end promotion demand likely raised sales.
+2017-11-13,12641.716,46,11,14057.312699999999,5935.554182931555,False,-0.23849444489458582,False,Holiday and year-end promotion demand likely raised sales.
+2017-11-20,27367.716,47,11,19242.78045,6326.563866294148,False,1.2842572558679106,False,Holiday and year-end promotion demand likely raised sales.
+2017-11-27,23324.762,48,11,20993.624,6216.710193118122,False,0.3749793584684969,False,Holiday and year-end promotion demand likely raised sales.
+2017-12-04,18961.002,49,12,20573.799,6304.605737404899,False,-0.25581250710593334,False,Holiday and year-end promotion demand likely raised sales.
+2017-12-11,25449.8,50,12,23775.82,3609.7022780142775,True,0.4637446168887002,False,Holiday and year-end promotion demand likely raised sales.
+2017-12-18,17948.247,51,12,21420.95275,3557.487069207095,False,-0.9761682003173127,False,Holiday and year-end promotion demand likely raised sales.
+2017-12-25,16060.185,52,12,19604.8085,4077.8656265481686,False,-0.8692349931600007,False,Holiday and year-end promotion demand likely raised sales.
+2018-01-01,9060.984,1,1,17129.804,6736.520451534461,True,-1.1977726569748726,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2018-01-08,7332.659,2,1,12600.51875,5191.215034054,False,-1.0147643115230665,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2018-01-15,13698.768,3,1,11538.149,4038.9592977144525,True,0.5349444846405463,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-01-22,9476.086,4,1,9892.12425,2702.1769585530346,False,-0.15396410241865957,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-01-29,5776.328,5,1,9070.96025,3437.8784321518588,False,-0.9583329704703382,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2018-02-05,5409.749,6,2,8590.23275,3869.341253457095,False,-0.8219703411164291,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2018-02-12,5648.0154,7,2,6577.5446,1938.3206979807314,False,-0.4795538741181209,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2018-02-19,4509.7519999999995,8,2,5335.9611,571.3629972481968,False,-1.4460318641200007,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2018-02-26,6164.182,9,2,5432.9246,691.3238978282969,False,1.0577638098395679,False,Post-holiday slowdown and fewer large orders likely reduced demand.
+2018-03-05,6965.41,10,3,5821.83985,1029.0351955712495,False,1.1113032430005159,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2018-03-12,8779.131,11,3,6604.61875,1773.9903309096471,False,1.2257745784245495,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2018-03-19,26029.904,12,3,11984.656749999998,9427.179321874222,False,1.4898674110728232,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-03-26,19382.9038,13,3,15289.337199999998,9014.5735985554,True,0.4541054055686009,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-04-02,10151.6085,14,4,16085.886825,8131.38238421302,False,-0.7297994417924963,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-04-09,5102.797,15,4,15166.803324999999,9349.132971080395,False,-1.0764641337470455,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2018-04-16,7631.758,16,4,10567.266824999999,6228.051317710794,False,-0.47133664693035726,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2018-04-23,5292.6326,17,4,7044.699025,2369.1239561129155,False,-0.7395418971131683,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2018-04-30,11606.721800000001,18,4,7408.477349999999,3025.8922426891454,False,1.3874401707937138,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-05-07,11772.475,19,5,9075.896850000001,3166.240359901494,False,0.851665648682431,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-05-14,14571.618,20,5,10810.861850000001,3922.2541896884336,False,0.9588251979912441,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-05-21,4357.192,21,5,10577.0017,4363.9611968866375,False,-1.4252669580190982,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2018-05-28,6581.8854,22,5,9320.7926,4680.486354297212,False,-0.5851757686432258,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2018-06-04,6481.39,23,6,7998.02135,4500.867433188035,False,-0.3369642346754803,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2018-06-11,15095.256,24,6,8128.930850000001,4756.169345348781,False,1.464692411932852,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-06-18,6318.9355,25,6,8619.366725,4318.618619781892,False,-0.5326775590839696,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2018-06-25,17261.1922,26,6,11289.193425000001,5714.581329309676,False,1.0450457226621395,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-07-02,11589.841999999999,27,7,12566.306425,4775.655788859998,False,-0.2044670864424035,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-07-09,9998.841,28,7,11292.202675,4550.589556443486,False,-0.28421848618903506,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-07-16,10896.305,29,7,12436.54505,3281.71025655287,False,-0.46934065764168914,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-07-23,9618.882,30,7,10525.967499999999,888.7529216021485,False,-1.0206273059162525,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-07-30,5205.628,31,7,8929.914,2539.9659847479625,False,-1.466273966802574,False,"Unusual drop; investigate promotion, bulk order, stockout, or operational event."
+2018-08-06,11128.53,32,8,9212.33625,2752.3650246031934,False,0.6961989899127775,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-08-13,22222.554,33,8,12043.8985,7236.149430346573,False,1.406639760272681,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-08-20,15330.072,34,8,13471.696,7161.223921875369,False,0.2595053611329237,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-08-27,20946.612,35,8,17406.942,5146.235805003114,False,0.6878172967820039,False,"Unusual spike; investigate promotion, bulk order, stockout, or operational event."
+2018-09-03,17672.048,36,9,19042.8215,3130.4230745752343,False,-0.4378876168953613,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2018-09-10,20166.201,37,9,18528.733249999997,2549.0378375517125,False,0.6423866001034926,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2018-09-17,26104.433,38,9,21222.3235,3541.697373771002,True,1.3784660248376344,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2018-09-24,12296.062,39,9,19059.686,5730.764479882656,False,-1.1802306697026388,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2018-10-01,21535.594,40,10,20025.572500000002,5744.49936471245,False,0.2628638988587625,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2018-10-08,16509.831000000002,41,10,19111.48,5999.895009612812,False,-0.4336157542476545,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2018-10-15,13270.8182,42,10,15903.076299999999,4164.642512557573,False,-0.6320489914951878,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2018-10-22,21535.27,43,10,18212.8783,4058.039525407346,False,0.8187184178957692,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2018-10-29,29017.467,44,10,20083.346550000002,6858.25890989382,False,1.3026805443450833,False,Back-to-office and pre-holiday purchasing may have increased orders.
+2018-11-05,20015.55,45,11,20959.776299999998,6461.919538980498,False,-0.14612164300469915,False,Holiday and year-end promotion demand likely raised sales.
+2018-11-12,30572.447,46,11,25285.1835,5282.549382151562,True,1.0008923944685433,False,Holiday and year-end promotion demand likely raised sales.
+2018-11-19,22212.769,47,11,25454.558250000002,5130.922993743826,False,-0.6318140525501436,False,Holiday and year-end promotion demand likely raised sales.
+2018-11-26,35998.9,48,11,27199.9165,7422.552004977391,True,1.1854391177184893,False,Holiday and year-end promotion demand likely raised sales.
+2018-12-03,21537.240999999998,49,12,27580.33925,6955.926028380153,True,-0.8687697691643332,False,Holiday and year-end promotion demand likely raised sales.
+2018-12-10,11542.834,50,12,22822.936,10047.753378419386,False,-1.122649170930833,False,Holiday and year-end promotion demand likely raised sales.
+2018-12-17,19457.068,51,12,22134.01075,10196.900435684678,False,-0.2625251434869244,False,Holiday and year-end promotion demand likely raised sales.
+2018-12-24,15210.8858,52,12,16937.0072,4456.809660489418,False,-0.3872997797735092,False,Holiday and year-end promotion demand likely raised sales.

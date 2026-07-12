@@ -1,0 +1,11 @@
+{
+  "top_category":"Technology",
+  "top_category_sales":827455.873,
+  "consistent_region":"East",
+  "avg_ship_days":3.961122449,
+  "top_months":"November, December, September",
+  "best_model":"XGBoost",
+  "forecast_1":38838.756360113,
+  "forecast_2":43234.6400097434,
+  "forecast_3":46559.9389884391
+}

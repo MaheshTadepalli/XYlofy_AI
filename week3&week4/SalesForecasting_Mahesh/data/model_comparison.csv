@@ -1,0 +1,4 @@
+Model,MAE,RMSE,MAPE,Forecast Month 1,Forecast Month 2,Forecast Month 3,Method Used
+XGBoost,16505.748509711757,20694.466805142445,16.0845139714907,38838.756360113024,43234.64000974336,46559.93898843906,RandomForest fallback; notebook contains XGBoost code
+Prophet,19974.739091410578,23113.979734135955,20.044855855101996,38289.46617001179,48143.11952458011,56098.578690911185,Trend + Fourier seasonality fallback for local execution; notebook contains Prophet code
+SARIMA,23148.496533333335,25766.124380588713,23.777552602479876,43476.474,19920.9974,58863.4128,Seasonal naive fallback for local execution; notebook contains SARIMA code
